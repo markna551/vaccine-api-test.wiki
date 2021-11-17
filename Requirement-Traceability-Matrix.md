@@ -5,5 +5,7 @@
 
 # Description
 ###  1. Get vaccination all people
+It should be getting all people's information that has vaccination appointment in each day until today
 
-###  1. Get vaccination people by date
+###  2. Get vaccination people by date
+It should be getting all people's information that has vaccination appointments that the date that matches the request date and can not request future date
